@@ -33,7 +33,7 @@ I'm a Computer Science undergraduate exploring **software engineering, backend s
 
 **🎓 Education**
 B.Tech CSBS · IET DAVV, Indore
-Graduating Jan 2028 · CGPA 8.5
+Graduating Jan 2028 · CGPA 8.7
 
 </td>
 <td>
